@@ -16,5 +16,5 @@ Den andra fasen av arbetet är nu avslutad, och vi går nu vidare till fas 3. Un
 Läs även information på Riksarkivets webbsida: [Arkivering by Design, Riksarkivet](https://riksarkivet.se/arkivering-by-design)
 
 Till höger finns länkar till det framtagna materialet från
-Fas 1 (sommar 2023)
-Fas 2 (sommar 2024)
+* Fas 1 (sommar 2023).
+* Fas 2 (sommar 2024).
