@@ -12,7 +12,7 @@ AbD säkerställer också att data är organiserad och kontinuerligt tillgängli
  
 Den andra fasen av arbetet är nu avslutad, och vi går nu vidare till fas 3. Under denna fas kommer vi att utvärdera resultaten från fas 2 genom att genomföra ett antal piloter, totalt sju stycken. Dessa piloter kommer att genomföras i praktiken inom olika verksamheter för att säkerställa att det framtagna materialet och de föreslagna lösningarna fungerar effektivt och uppfyller de verkliga behoven. Målet är att säkerställa att Arkivering by design inte bara är teoretiskt solid, utan även praktiskt användbar och värdefull i verkliga verksamheter.
  
-Läs även information på Riksarkivets webbsida: [Arkivering by Design, Riksarkivet](https://riksarkivet.se/arkivering-by-design)
+Läs även information på Riksarkivets webbsida [Arkivering by Design, Riksarkivet](https://riksarkivet.se/arkivering-by-design) samt på [SKR:s webbsida](https://skr.se/skr/naringslivarbetedigitalisering/digitalisering/informationsforvaltning/arkiveringbydesign.77054.html).
 
 Till höger finns länkar till det framtagna materialet från
 * Fas 1 (sommar 2023).
