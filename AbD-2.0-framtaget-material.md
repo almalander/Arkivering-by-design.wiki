@@ -2,7 +2,7 @@ Här finns material från Arkivering by design fas 2. Observera att allt materia
 
 Vägledning: [AbD v 2.0 final.pdf](https://github.com/user-attachments/files/16713753/AbD.v.2.0.final.pdf)
 
-Bilaga 2, checklista: [Bilaga 1 - AbD checklista 2.0.xlsx](https://github.com/user-attachments/files/16713761/Bilaga.1.-.AbD.checklista.2.0.xlsx)
+Bilaga 1, checklista: [Bilaga 1 - AbD checklista 2.0.xlsx](https://github.com/user-attachments/files/16713761/Bilaga.1.-.AbD.checklista.2.0.xlsx)
 
 Bilaga 2, analysverktyg: [Bilaga 2 - Analysverktyg mall 2.0.xlsx](https://github.com/user-attachments/files/16713762/Bilaga.2.-.Analysverktyg.mall.2.0.xlsx)
 
