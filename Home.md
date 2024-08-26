@@ -1,6 +1,5 @@
-## Välkommen till Arkivering by Design wikin. 
+# Välkommen till Arkivering by Design wikin. 
 
-**# Arkivering by design**
 ### Arkivering by design syftar till att förbättra digital arkivering oberoende av regelverk och utgår från två centrala begrepp: hållbarhet och tillgänglighet. Genom användarcentrerad tillämpning stärks informationens långsiktiga hållbarhet och tillgänglighet, vilket gynnar såväl verksamheten som medborgarna.
  
 Långsiktig och hållbar informationshantering är en viktig del i demokratin och offentlig sektorns transparens. En välorganiserad informationshantering är också grunden för AI. Effektiv informationshantering minskar dessutom den negativa miljöpåverkan och bidrar till en grönare framtid.
